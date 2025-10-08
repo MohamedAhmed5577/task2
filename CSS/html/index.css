@@ -1,0 +1,456 @@
+/* star general style */
+.container {
+  width: 80%;
+  margin: auto;
+  margin-top: 10%;
+}
+.float-left {
+  float: left;
+}
+.float-right {
+  float: right;
+}
+.clear {
+  clear: both;
+}
+div img {
+  width: 100%;
+}
+
+p {
+  color: rgb(140, 149, 160);
+}
+
+/* end general style */
+
+/*star section 1*/
+.hero--img {
+  width: 30%;
+  float: right;
+  margin-right: 10%;
+}
+.hero--img img {
+  border-radius: 20px;
+  -webkit-border-radius: 20px;
+  -moz-border-radius: 20px;
+  -ms-border-radius: 20px;
+  -o-border-radius: 20px;
+}
+
+.hero--content {
+  font-size: x-large;
+  display: inline-block;
+}
+
+.button {
+  background-color: black;
+  color: white;
+  padding: 25px 32px;
+  margin: 0px 16px 0px 0px;
+  border-radius: 10px;
+
+  font-size: large;
+}
+div button {
+  background-color: transparent;
+  color: black;
+  padding: 25px 50px;
+  margin: 20px 10px;
+  border-radius: 10px;
+  border-color: rgb(241, 234, 234);
+
+  font-size: large;
+}
+/*end  section 1*/
+
+/*start  section 2*/
+.title {
+  text-align: center;
+  margin-top: 10%;
+  font-size: x-large;
+}
+.benefit-cards {
+  text-align: center;
+  margin-bottom: 5%;
+  margin-top: 50px;
+}
+.card-1 .div {
+  width: 34px;
+  height: 34px;
+  text-align: center;
+  border-style: solid;
+  border-width: 17px;
+  border-color: blue;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  margin: auto;
+}
+
+.card-2 .div {
+  width: 34px;
+  height: 34px;
+  text-align: center;
+  border-style: solid;
+  border-width: 17px;
+  border-color: rgb(158, 235, 196);
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  margin: auto;}
+
+.card-2 .section-2{
+        background-color:white;
+    width: 100%;
+    height: 100%;
+    border-radius:50%;
+    margin: auto;
+}
+
+
+.card-3 .div {
+  width: 34px;
+  height: 34px;
+  text-align: center;
+  border-style: solid;
+  border-width: 17px;
+  border-color: blueviolet;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  margin: auto;}
+
+
+.div .section-1{
+    background-color:rgb(133, 104, 104);
+    width: 100%;
+    height: 100%;
+
+}
+
+
+
+.div .section-3{
+    background-color:rgb(164, 7, 7);
+    width: 100%;
+    height: 100%;
+
+}
+
+
+.benefit-cards .card-1 {
+  background-color: rgb(219, 234, 254);
+  width: 21%;
+  text-align: center;
+  margin-right: 40px;
+  border-width: 50px;
+  padding: 45px 45px;
+  border-radius: 10px;
+  display: inline-block;
+}
+.benefit-cards .card-2 {
+  background-color: rgb(208, 250, 229);
+  width: 21%;
+  text-align: center;
+  margin-right: 40px;
+  border-width: 50px;
+  padding: 50px 50px;
+  border-radius: 10px;
+  display: inline-block;
+}
+.benefit-cards .card-3 {
+  background-color: rgb(243, 232, 255);
+  width: 21%;
+  text-align: center;
+  margin-right: 40px;
+  border-width: 50px;
+  padding: 50px 50px;
+  border-radius: 10px;
+  display: inline-block;
+}
+.more-benefit .content {
+  float: right;
+  padding: 0 0 24;
+  margin-left: 40px;
+}
+
+.more-benefit .content h3 {
+  color: #000000;
+}
+.content .g {
+  border-left: 6px solid black;
+  padding-left: 27px;
+}
+.content .n {
+  border-left: 6px solid black;
+  padding-left: 27px;
+}
+.content .r {
+  border-left: 6px solid black;
+  padding-left: 27px;
+}
+.image img {
+  width: 50%;
+  border-radius: 10px;
+}
+/*end  section 2*/
+
+/*Start section 3*/
+.cards-header {
+  margin: auto;
+}
+.cards-header .card1 {
+  display: inline-block;
+  background-color: rgb(166, 255, 255);
+  width: 21%;
+  text-align: center;
+  margin-right: 40px;
+  border-width: 50px;
+  padding: 50px 50px;
+  border-radius: 10px;
+}
+.cards-header .card1 img {
+  width: 60px;
+  width: 60px;
+  height: 60px;
+  border-radius: 30px;
+  float: left;
+}
+
+.cards-header h3 {
+  color: #000000;
+}
+
+.cards-header .card2 {
+  display: inline-block;
+  background-color: rgb(217, 255, 242);
+  width: 21%;
+  text-align: center;
+  margin-right: 40px;
+  border-width: 50px;
+  padding: 50px 50px;
+  border-radius: 10px;
+}
+.cards-header .card2 img {
+  width: 60px;
+  width: 60px;
+  height: 60px;
+  border-radius: 30px;
+  float: left;
+}
+
+.cards-header .card3 {
+  display: inline-block;
+  background-color: rgb(255, 243, 255);
+  width: 21%;
+  text-align: center;
+  margin-right: 40px;
+  border-width: 50px;
+  padding: 50px 50px;
+  border-radius: 10px;
+}
+.cards-header .card3 img {
+  width: 60px;
+  width: 60px;
+  height: 60px;
+  border-radius: 30px;
+  float: left;
+}
+.statistic {
+  display: flex;
+  align-items: center;
+  background-color: #ecf1f6;
+  padding: 25px;
+  margin: 40px auto;
+  width: 90%;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.statistic div {
+  flex: 1;
+  margin: 0 10px;
+}
+
+.statistic h1 {
+  font-size: 30px;
+  color: #000000;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.statistic p {
+  font-size: 14px;
+  color: #555;
+  margin: 0;
+}
+/* end  section 3 */
+
+/*start section 4 */
+
+.membership-form .container .form-groub form {
+  width: 50%;
+  margin: auto;
+}
+.membership-form .title {
+  text-align: center;
+  margin-bottom: 90px;
+}
+
+.membership-form {
+  background-color: #fff;
+  padding: 30px;
+  width: 100%;
+  border-radius: 15px;
+}
+
+.container .title h1 {
+  font-size: 50px;
+  margin-bottom: 10px;
+  color: #333;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+}
+
+.form-groub {
+  display: flex;
+  gap: 6%; /* المسافه فوق وتحت بين زرار input*/
+  margin-bottom: 15px;
+}
+
+.First-name,
+.Last-name {
+  flex: 8; /* المسافه بين زرار ال   input*/
+}
+
+form label {
+  font-weight: bold;
+  margin-bottom: 20px;
+  display: block;
+  color: #444;
+}
+
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: 25px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 50px;
+}
+
+textarea {
+  height: 50px;
+}
+
+button {
+  color: white;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+form p {
+  font-size: 12px;
+  color: #888;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* end  section 4 */
+
+/* stare  section 5*/
+
+/* *{
+    margin: 0;
+    padding: 0;
+box-sizing: border-box ;
+} */
+
+.footer {
+  background-color: rgb(16, 24, 40);
+}
+
+.content .footer-info {
+  width: 30%;
+  margin-top: 80px;
+  float: left;
+}
+
+.content .footer-info a {
+  text-decoration: none;
+  padding: 3px;
+  color: rgb(140, 149, 160);
+  font-size: 20px;
+}
+
+.content .footer-info h1 {
+  color: white;
+}
+
+.content .quick-links {
+  display: inline-block;
+  margin-top: 80px;
+  margin-left: 13%;
+}
+
+.content .quick-links a {
+  margin-right: 40px;
+  text-decoration: none;
+  display: block;
+  padding: 15px;
+  color: rgb(140, 149, 160);
+}
+.content .quick-links h1 {
+  color: white;
+}
+
+.content .contact-info-1 {
+  margin-top: 80px;
+  float: right;
+}
+
+.content .contact-info-1 h1,
+h3 {
+  color: white;
+}
+
+.hamada {
+  display: inline-block;
+}
+.hamada h3 {
+  color: rgb(140, 149, 160);
+  padding-top: 10%;
+}
+.href {
+  float: right;
+  text-decoration: none;
+  color: rgb(140, 149, 160);
+  margin-top: 50px;
+  padding-bottom: 15%;
+}
+.href a {
+  text-decoration: none;
+  color: rgb(140, 149, 160);
+  font-size: 20px;
+  padding: 10px;
+}
+.border {
+  border-top: 2px solid rgb(60, 60, 60);
+  margin-top: 40px;
+}
+
+/* end  section 5 */
